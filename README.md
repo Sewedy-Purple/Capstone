@@ -8,13 +8,11 @@ Below is the production README for the repository. It uses GitHub‑native rende
 
 <div align="center">
 
+https://pdpc.gov.eg/guidelines
+
 <img src="https://raw.githubusercontent.com/nexus-eg/nexus-n1/main/assets/nexus-n1-hero.svg" width="420" alt="Nexus N1 — 18 cm connected dashcam" />
 
 **Build something extraordinary. Then prove it works.**
-
-[![CI — Firmware Build](https://github.com/nexus-eg/nexus-n1/actions/workflows/firmware-ci.yml/badge.svg)](https://github.com/nexus-eg/nexus-n1/actions/workflows/firmware-ci.yml)
-[![Hardware — KiCad ERC/DRC](https://github.com/nexus-eg/nexus-n1/actions/workflows/kicad-check.yml/badge.svg)](https://github.com/nexus-eg/nexus-n1/actions/workflows/kicad-check.yml)
-[![Docs — Link Check](https://github.com/nexus-eg/nexus-n1/actions/workflows/docs-lint.yml/badge.svg)](https://github.com/nexus-eg/nexus-n1/actions/workflows/docs-lint.yml)
 [![License: CERN-OHL-S 2.0](https://img.shields.io/badge/License-CERN--OHL--S%202.0-brightgreen.svg)](LICENSE)
 [![Firmware: ESP-IDF v5.3](https://img.shields.io/badge/Firmware-ESP--IDF%20v5.3-blue?logo=espressif)](firmware/)
 [![Target: Egypt NTRA + PDPL](https://img.shields.io/badge/Regulatory-Egypt%20NTRA%20%2B%20PDPL-red)](docs/legal/)
