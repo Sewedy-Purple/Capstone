@@ -35,3 +35,9 @@ https://pdpc.gov.eg/guidelines
 - **Main hurdle:** Privacy laws + software integration
 
 **Shared caveat:** Hardware must include visible recording indicators (blinking LED, window stickers) — consent/notice required by law and company policy.
+
+---
+
+# Report :
+
+Two-track go-to-market: B2C sells drivers via social demos, group outreach, founder discounts, accessory-shop commissions—fast cash, proof. B2B pitches Uber/fleets "incident verification telemetry" via LinkedIn, pilots. Mandatory visible recording indicators for legal consent compliance.
